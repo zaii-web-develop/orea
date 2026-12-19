@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 88" fill="none" role="img" aria-label="ORÉA Droplet Mark">
+  <path fill="currentColor"
+    d="M32 4C32 4 58 37.5 58 58C58 72.4 46.4 84 32 84C17.6 84 6 72.4 6 58C6 37.5 32 4 32 4ZM32 14.8C22.4 29.1 13.5 44.8 13.5 58C13.5 68.2 21.8 76.5 32 76.5C42.2 76.5 50.5 68.2 50.5 58C50.5 44.8 41.6 29.1 32 14.8Z"/>
+  <circle cx="32" cy="58" r="6" fill="currentColor"/>
+</svg>

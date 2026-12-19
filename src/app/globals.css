@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: var(--font-serif), "Cormorant Garamond", Georgia, serif;
+  --font-sans: var(--font-sans), "Manrope", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  --orea-ivory: #f8f6f0;
+  --orea-porcelain: #f3f0e9;
+  --orea-cream: #eee8de;
+  --orea-ink: #171613;
+  --orea-gold: #b58a48;
+}
+
+html,
+body {
+  background-color: var(--orea-ivory);
+  color: var(--orea-ink);
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-feature-settings: "kern" 1, "liga" 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-editorial {
+  font-family: var(--font-serif), "Cormorant Garamond", Georgia, serif;
+}
+
+.font-script {
+  font-family: var(--font-script), "Pinyon Script", Georgia, cursive;
+}
+
+@keyframes oreaShadowDrift {
+  0% {
+    transform: skewX(-12deg) translate3d(0%, 0%, 0);
+  }
+  100% {
+    transform: skewX(-10deg) translate3d(2.5%, 1.5%, 0);
+  }
+}
+
+@keyframes oreaScrollPulse {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  40% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(240%);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -4,9 +4,9 @@ out
 .env*.local
 npm-debug.log*
 *.tsbuildinfo
-.playwright-mcp/
-backups/
-assets/
-blender/
+/.playwright-mcp/
+/backups/
+/assets/
+/blender/
 *.blend
 *.blend1
